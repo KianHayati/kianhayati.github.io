@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ثبت سفارش | نَخ</title>
+  <meta name="description" content="فروشگاه نمونه‌ی پوشاک نَخ — یک پروژه‌ی نمونه‌کار">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="checkout">
+  <main>
+    <section class="section">
+      <div id="emptyCart" class="empty" hidden><h1 class="page-title">سبدت خالی است</h1><a class="btn" href="shop.html">رفتن به فروشگاه</a></div>
+      <div id="success" class="panel success" hidden>
+        <div class="tick">✓</div>
+        <h1 class="page-title">سفارش ثبت شد</h1>
+        <p>کد پیگیری: <b id="orderId" dir="ltr"></b></p>
+        <p class="muted">این یک سفارش آزمایشی است. پولی پرداخت نشد و کالایی ارسال نمی‌شود.</p>
+        <a class="btn" href="account.html">دیدن سفارش‌ها</a>
+      </div>
+      <div id="checkoutBox" hidden>
+        <h1 class="page-title">ثبت سفارش</h1>
+        <div class="checkout">
+          <form class="panel form" id="orderForm">
+            <label>نام و نام خانوادگی<input name="name" autocomplete="name" required></label>
+            <label>موبایل<input name="phone" inputmode="numeric" maxlength="11" required></label>
+            <label>شهر<input name="city" required></label>
+            <label>کد پستی<input name="postal" inputmode="numeric" maxlength="10" required></label>
+            <label class="wide">نشانی کامل<textarea name="address" rows="3" required></textarea></label>
+            <fieldset class="wide"><legend>روش ارسال</legend>
+              <label class="radio"><input type="radio" name="method" value="post" checked> پست پیشتاز (۹۰٬۰۰۰ تومان، بالای ۵ میلیون رایگان)</label>
+              <label class="radio"><input type="radio" name="method" value="courier"> پیک همان روز (۱۵۰٬۰۰۰ تومان)</label>
+            </fieldset>
+            <p class="note wide">پرداخت آزمایشی است و درگاه بانکی ندارد.</p>
+            <button class="btn wide">ثبت سفارش آزمایشی</button>
+          </form>
+          <aside class="panel summary" id="orderSummary"></aside>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="products.js"></script>
+  <script src="layout.js"></script>
+  <script src="app.js"></script>
+  <script src="pages.js"></script>
+</body>
+</html>

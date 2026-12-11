@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>فروشگاه | نَخ</title>
+  <meta name="description" content="فروشگاه نمونه‌ی پوشاک نَخ — یک پروژه‌ی نمونه‌کار">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="shop">
+  <main>
+    <section class="section">
+      <div class="section-head">
+        <div><h1 class="page-title">فروشگاه</h1><p class="muted" id="resultCount"></p></div>
+        <div class="tools">
+          <input type="search" id="search" placeholder="جستجو…" aria-label="جستجوی محصول">
+          <select id="sort" aria-label="مرتب‌سازی">
+            <option value="new">جدیدترین</option>
+            <option value="cheap">ارزان‌ترین</option>
+            <option value="expensive">گران‌ترین</option>
+          </select>
+        </div>
+      </div>
+      <div class="shop-layout">
+        <details class="panel filter-box" id="filterBox">
+          <summary>فیلترها</summary>
+          <form id="filters">
+            <fieldset><legend>دسته</legend><div class="checks" id="fCat"></div></fieldset>
+            <fieldset><legend>رنگ</legend><div class="checks" id="fColor"></div></fieldset>
+            <fieldset><legend>سایز</legend><div class="checks" id="fSize"></div></fieldset>
+            <fieldset><legend>حداکثر قیمت</legend>
+              <input type="range" name="price" min="400000" step="1" aria-label="حداکثر قیمت">
+              <output id="priceOut"></output>
+            </fieldset>
+            <button type="reset" class="btn ghost small">حذف فیلترها</button>
+          </form>
+        </details>
+        <div>
+          <div class="grid" id="grid"></div>
+          <p class="empty" id="empty" hidden>چیزی پیدا نشد. فیلترها را کمتر کن.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="products.js"></script>
+  <script src="layout.js"></script>
+  <script src="app.js"></script>
+  <script src="pages.js"></script>
+</body>
+</html>

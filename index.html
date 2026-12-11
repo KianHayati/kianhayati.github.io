@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>سایت شخصی</title>
+  <meta name="description" content="سایت شخصی، نمونه‌کارها و نوشته‌های کیان حیاتی">
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+  <main>
+    <section class="hero">
+      <div>
+        <p class="pill"><i></i> طراح وب</p>
+        <p class="hello">سلام، من</p>
+        <h1 id="name"></h1>
+        <p class="role" id="role"></p>
+        <p class="intro" id="intro"></p>
+        <p class="row"><a class="btn" href="#work">دیدن کارها</a><a class="btn ghost" href="#about">بیشتر بشناس</a></p>
+      </div>
+      <div class="code" dir="ltr" aria-hidden="true">
+        <div class="dots"><i></i><i></i><i></i><span>kian.js</span></div>
+<pre><b>const</b> kian = {
+  age: <em>17</em>,
+  role: <em>"Web Designer"</em>,
+  loves: [<em>"UI"</em>, <em>"CSS"</em>, <em>"AI"</em>],
+  <b>build</b>(idea) {
+    <b>return</b> design(idea)
+      .code()
+      .test();
+  }
+};<span class="cursor"></span></pre>
+      </div>
+    </section>
+    <div class="ticker" dir="ltr" aria-hidden="true"><div id="ticker"></div></div>
+    <section class="block" id="about">
+      <h2>درباره‌ی من</h2>
+      <div id="about-text"></div>
+    </section>
+    <section class="block">
+      <h2>چه کار می‌کنم</h2>
+      <div class="cards" id="services"></div>
+    </section>
+    <section class="block">
+      <h2>مهارت‌ها</h2>
+      <div id="skills"></div>
+    </section>
+    <section class="block" id="work">
+      <h2>نمونه‌کارها</h2>
+      <div id="projects"></div>
+    </section>
+    <section class="block">
+      <h2>روش کارم</h2>
+      <div class="cards two" id="steps"></div>
+    </section>
+    <section class="block">
+      <h2>تازه‌ترین نوشته‌ها</h2>
+      <div id="latest"></div>
+    </section>
+    <section class="block" id="contact">
+      <h2>در تماس باشیم</h2>
+      <div class="row" id="links"></div>
+    </section>
+  </main>
+  <script src="content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

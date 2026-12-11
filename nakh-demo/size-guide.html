@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>راهنمای سایز | نَخ</title>
+  <meta name="description" content="فروشگاه نمونه‌ی پوشاک نَخ — یک پروژه‌ی نمونه‌کار">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="size">
+  <main>
+    <section class="section narrow">
+      <h1 class="page-title">راهنمای سایز</h1>
+      <p class="muted">اندازه‌ها تقریبی و بر حسب سانتی‌متر هستند.</p>
+      <div class="panel table-wrap">
+        <h3>لباس</h3>
+        <table>
+          <tr><th>سایز</th><th>دور سینه</th><th>دور کمر</th><th>قد آستین</th></tr>
+          <tr><td>S</td><td>۸۸ تا ۹۴</td><td>۷۲ تا ۷۸</td><td>۶۰</td></tr>
+          <tr><td>M</td><td>۹۵ تا ۱۰۱</td><td>۷۹ تا ۸۵</td><td>۶۲</td></tr>
+          <tr><td>L</td><td>۱۰۲ تا ۱۰۸</td><td>۸۶ تا ۹۲</td><td>۶۴</td></tr>
+          <tr><td>XL</td><td>۱۰۹ تا ۱۱۶</td><td>۹۳ تا ۱۰۰</td><td>۶۵</td></tr>
+        </table>
+        <h3>کفش</h3>
+        <table>
+          <tr><th>سایز</th><td>38</td><td>39</td><td>40</td><td>41</td><td>42</td><td>43</td></tr>
+          <tr><th>طول پا</th><td>۲۴</td><td>۲۴٫۵</td><td>۲۵٫۵</td><td>۲۶</td><td>۲۷</td><td>۲۷٫۵</td></tr>
+        </table>
+      </div>
+      <form class="panel form" id="sizeForm">
+        <label>قد (cm)<input name="h" type="number" min="140" max="210" required></label>
+        <label>وزن (kg)<input name="w" type="number" min="40" max="140" required></label>
+        <button class="btn wide">سایزم را پیشنهاد بده</button>
+        <output class="wide result" id="sizeResult"></output>
+      </form>
+    </section>
+  </main>
+  <script src="products.js"></script>
+  <script src="layout.js"></script>
+  <script src="app.js"></script>
+  <script src="pages.js"></script>
+</body>
+</html>

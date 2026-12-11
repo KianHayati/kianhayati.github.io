@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>نَخ | پوشاک روزمره</title>
+  <meta name="description" content="فروشگاه نمونه‌ی پوشاک نَخ — یک پروژه‌ی نمونه‌کار">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">کالکشن زمستان ۱۴۰۵</p>
+        <h1>لباسی که<br><em>حرف</em> می‌زند.</h1>
+        <p class="lead">فرم‌های ساده، رنگ‌های جسور، دوخت ماندگار. هر قطعه طوری طراحی شده که با بقیه ست شود.</p>
+        <div class="row">
+          <a class="btn" href="shop.html">دیدن کالکشن</a>
+          <a class="btn ghost" href="#studio">ست خودت را بساز</a>
+        </div>
+      </div>
+      <div class="hero-art" id="heroArt" aria-hidden="true"></div>
+    </section>
+
+    <div class="marquee" aria-hidden="true"><div id="marquee"></div></div>
+
+    <section class="section cats-section" aria-label="دسته‌بندی‌ها">
+      <div class="cats reveal" id="cats"></div>
+    </section>
+
+    <section class="section best">
+      <div class="section-head reveal">
+        <div><p class="eyebrow">محبوب‌ترین‌ها</p><h2>پرفروش‌ها</h2></div>
+        <div class="tools">
+          <a class="btn ghost small" href="shop.html">همه‌ی محصولات</a>
+          <button class="round" data-scroll="1" aria-label="قبلی">→</button>
+          <button class="round" data-scroll="-1" aria-label="بعدی">←</button>
+        </div>
+      </div>
+      <div class="rail" id="rail"></div>
+    </section>
+
+    <section class="section studio" id="studio">
+      <div class="reveal">
+        <p class="eyebrow">ابزار اختصاصی</p>
+        <h2>ست‌ساز</h2>
+        <p>بالاتنه، پایین‌تنه و کفش را عوض کن و ترکیب را زنده ببین.</p>
+      </div>
+      <div class="studio-board" id="board"></div>
+      <div class="studio-foot">
+        <strong id="setTotal"></strong>
+        <button class="btn" id="addSet">افزودن کل ست به سبد</button>
+      </div>
+    </section>
+
+    <section class="section story reveal" id="story">
+      <h2>کمتر بخر،<br>بهتر بپوش.</h2>
+      <div class="stats">
+        <div><b data-count="100">۰</b><span>٪ پنبه در تیشرت‌ها</span></div>
+        <div><b data-count="14">۰</b><span>روز مهلت تعویض</span></div>
+        <div><b data-count="12">۰</b><span>قطعه‌ی قابل ست</span></div>
+      </div>
+    </section>
+  </main>
+  <script src="products.js"></script>
+  <script src="layout.js"></script>
+  <script src="app.js"></script>
+  <script src="pages.js"></script>
+</body>
+</html>
