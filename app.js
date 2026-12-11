@@ -50,7 +50,7 @@ $("#theme").addEventListener("click", () => {
 const page = document.body.dataset.page;
 
 if (page === "home") {
-  document.title = ME.name;
+  document.title = `${ME.name} | ${ME.role}`;
   $("#name").textContent = ME.name;
   $("#role").textContent = ME.role;
   $("#intro").textContent = ME.intro;
